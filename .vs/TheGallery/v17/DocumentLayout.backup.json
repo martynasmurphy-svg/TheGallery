@@ -3,11 +3,15 @@
   "WorkspaceRootPath": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|c:\\users\\marty\\onedrive\\documents\\a2 ssd\\3389_murphymartin\\the gallery (main)\\thegallery\\thegallery\\objects\\exhibitions_stock_salestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|solutionrelative:thegallery\\objects\\exhibitions_stock_salestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|c:\\users\\marty\\onedrive\\documents\\a2 ssd\\3389_murphymartin\\the gallery (main)\\thegallery\\thegallery\\objects\\exhibition_salestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|solutionrelative:thegallery\\objects\\exhibition_salestable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|c:\\users\\marty\\onedrive\\documents\\a2 ssd\\3389_murphymartin\\the gallery (main)\\thegallery\\thegallery\\objects\\customertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\thegallery\\objects\\customertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|solutionrelative:thegallery\\objects\\customertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -23,6 +27,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Exhibitions_Stock_SalesTable.cs",
+              "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\Exhibitions_Stock_SalesTable.cs",
+              "RelativeDocumentMoniker": "TheGallery\\Objects\\Exhibitions_Stock_SalesTable.cs",
+              "ToolTip": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\Exhibitions_Stock_SalesTable.cs",
+              "RelativeToolTip": "TheGallery\\Objects\\Exhibitions_Stock_SalesTable.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T16:22:05.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Exhibition_SalesTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\Exhibition_SalesTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\Exhibition_SalesTable.cs",
@@ -35,7 +52,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "CustomerTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\CustomerTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\CustomerTable.cs",
@@ -43,8 +60,7 @@
               "RelativeToolTip": "TheGallery\\Objects\\CustomerTable.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T16:59:01.739Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T16:59:01.739Z"
             }
           ]
         }
