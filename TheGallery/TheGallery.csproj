@@ -58,6 +58,7 @@
     <Compile Include="Objects\Exhibition_SalesTable.cs" />
     <Compile Include="Objects\GuestTable.cs" />
     <Compile Include="Objects\Guest_ExhibitionsTable.cs" />
+    <Compile Include="Objects\OrdersTable.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Properties\Resources.resx">
