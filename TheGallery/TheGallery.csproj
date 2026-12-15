@@ -61,6 +61,7 @@
     <Compile Include="Objects\OrdersTable.cs" />
     <Compile Include="Objects\StaffTable.cs" />
     <Compile Include="Objects\StockTable.cs" />
+    <Compile Include="Objects\Supplies_SalesTable.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Properties\Resources.resx">
