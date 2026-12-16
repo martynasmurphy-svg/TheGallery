@@ -7,3 +7,13 @@ C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\TheGallery\TheGallery
 C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\TheGallery\TheGallery\obj\Debug\TheGallery.csproj.CoreCompileInputs.cache
 C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\TheGallery\TheGallery\obj\Debug\TheGallery.exe
 C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\TheGallery\TheGallery\obj\Debug\TheGallery.pdb
+C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\bin\Debug\TheGallery.exe.config
+C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\bin\Debug\TheGallery.exe
+C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\bin\Debug\TheGallery.pdb
+C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\obj\Debug\TheGallery.csproj.AssemblyReference.cache
+C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\obj\Debug\TheGallery.exe.config
+C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\obj\Debug\TheGallery.Properties.Resources.resources
+C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\obj\Debug\TheGallery.csproj.GenerateResource.cache
+C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\obj\Debug\TheGallery.csproj.CoreCompileInputs.cache
+C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\obj\Debug\TheGallery.exe
+C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\obj\Debug\TheGallery.pdb

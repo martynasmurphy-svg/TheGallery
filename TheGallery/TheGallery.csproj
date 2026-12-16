@@ -53,6 +53,7 @@
       <DependentUpon>SearchForm.cs</DependentUpon>
     </Compile>
     <Compile Include="Objects\CustomerTable.cs" />
+    <Compile Include="Objects\Database.cs" />
     <Compile Include="Objects\ExhibitionsTable.cs" />
     <Compile Include="Objects\Exhibitions_Stock_SalesTable.cs" />
     <Compile Include="Objects\Exhibition_SalesTable.cs" />
