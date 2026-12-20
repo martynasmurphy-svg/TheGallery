@@ -3,11 +3,15 @@
   "WorkspaceRootPath": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|c:\\users\\marty\\onedrive\\documents\\a2 ssd\\3389_murphymartin\\the gallery (main)\\thegallery\\thegallery\\dbaccess\\exhibition_stock_salestabledbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|solutionrelative:thegallery\\dbaccess\\exhibition_stock_salestabledbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|c:\\users\\marty\\onedrive\\documents\\a2 ssd\\3389_murphymartin\\the gallery (main)\\thegallery\\thegallery\\dbaccess\\exhibition_salestabledbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|solutionrelative:thegallery\\dbaccess\\exhibition_salestabledbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|c:\\users\\marty\\onedrive\\documents\\a2 ssd\\3389_murphymartin\\the gallery (main)\\thegallery\\thegallery\\dbaccess\\customertabledbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\thegallery\\dbaccess\\customertabledbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CD0D4197-BF9D-48D5-AF15-CC4F8E4E8EB6}|TheGallery\\TheGallery.csproj|solutionrelative:thegallery\\dbaccess\\customertabledbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -79,6 +83,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Exhibition_Stock_SalesTableDBAccess.cs",
+              "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\DBAccess\\Exhibition_Stock_SalesTableDBAccess.cs",
+              "RelativeDocumentMoniker": "TheGallery\\DBAccess\\Exhibition_Stock_SalesTableDBAccess.cs",
+              "ToolTip": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\DBAccess\\Exhibition_Stock_SalesTableDBAccess.cs",
+              "RelativeToolTip": "TheGallery\\DBAccess\\Exhibition_Stock_SalesTableDBAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T16:47:47.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Exhibition_SalesTableDBAccess.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\DBAccess\\Exhibition_SalesTableDBAccess.cs",
               "RelativeDocumentMoniker": "TheGallery\\DBAccess\\Exhibition_SalesTableDBAccess.cs",
@@ -91,7 +108,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "CustomerTableDBAccess.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\DBAccess\\CustomerTableDBAccess.cs",
               "RelativeDocumentMoniker": "TheGallery\\DBAccess\\CustomerTableDBAccess.cs",
@@ -99,12 +116,11 @@
               "RelativeToolTip": "TheGallery\\DBAccess\\CustomerTableDBAccess.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-17T22:48:31.132Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-17T22:48:31.132Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "SearchForm.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\GUI\\SearchForm.cs",
               "RelativeDocumentMoniker": "TheGallery\\GUI\\SearchForm.cs",
@@ -116,7 +132,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "SearchForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\GUI\\SearchForm.cs",
               "RelativeDocumentMoniker": "TheGallery\\GUI\\SearchForm.cs",
@@ -127,7 +143,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Database.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\Database.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\Database.cs",
@@ -139,7 +155,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Supplies_Stock_SalesTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\Supplies_Stock_SalesTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\Supplies_Stock_SalesTable.cs",
@@ -151,7 +167,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Supplies_SalesTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\Supplies_SalesTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\Supplies_SalesTable.cs",
@@ -163,7 +179,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "StockTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\StockTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\StockTable.cs",
@@ -175,7 +191,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "StaffTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\StaffTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\StaffTable.cs",
@@ -187,7 +203,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "OrdersTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\OrdersTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\OrdersTable.cs",
@@ -199,7 +215,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "GuestTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\GuestTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\GuestTable.cs",
@@ -211,7 +227,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Guest_ExhibitionsTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\Guest_ExhibitionsTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\Guest_ExhibitionsTable.cs",
@@ -223,7 +239,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "ExhibitionsTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\ExhibitionsTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\ExhibitionsTable.cs",
@@ -235,7 +251,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "Exhibitions_Stock_SalesTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\Exhibitions_Stock_SalesTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\Exhibitions_Stock_SalesTable.cs",
@@ -247,7 +263,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "Exhibition_SalesTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\Exhibition_SalesTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\Exhibition_SalesTable.cs",
@@ -259,7 +275,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "CustomerTable.cs",
               "DocumentMoniker": "C:\\Users\\marty\\OneDrive\\Documents\\A2 SSD\\3389_MurphyMartin\\The Gallery (Main)\\TheGallery\\TheGallery\\Objects\\CustomerTable.cs",
               "RelativeDocumentMoniker": "TheGallery\\Objects\\CustomerTable.cs",
