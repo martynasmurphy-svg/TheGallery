@@ -24,6 +24,11 @@ namespace TheGallery.Objects
             PaidInFull = paidInFull;
             DeliveryRequired = deliveryRequired;
         }
+        public Exhibition_SalesTable()
+        {
+
+        }
+
         public int ExhibitionSalesID
         {
             get { return _exhibitionSalesID; }
