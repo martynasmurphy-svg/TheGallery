@@ -20,6 +20,10 @@ namespace TheGallery.Objects
             StockID = stockID;
             Quantity = quantity;
         }
+        public Exhibitions_Stock_SalesTable()
+        {
+
+        }
         public int ExhibitionStockID
         {
             get { return _exhibitionStockID; }
