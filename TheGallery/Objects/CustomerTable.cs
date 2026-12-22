@@ -29,6 +29,11 @@ namespace TheGallery.Objects
             Email = email;
             
         }
+        public CustomerTable()
+        {
+
+        }
+
         public int CustomerID
         {
             get { return _customerID; }
