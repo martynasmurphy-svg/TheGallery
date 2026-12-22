@@ -17,3 +17,4 @@ C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\Th
 C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\obj\Debug\TheGallery.csproj.CoreCompileInputs.cache
 C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\obj\Debug\TheGallery.exe
 C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\obj\Debug\TheGallery.pdb
+C:\Users\marty\OneDrive\Documents\A2 SSD\3389_MurphyMartin\The Gallery (Main)\TheGallery\TheGallery\obj\Debug\TheGallery.GUI.SearchForm.resources

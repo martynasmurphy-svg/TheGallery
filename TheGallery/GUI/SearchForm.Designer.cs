@@ -28,12 +28,33 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.TestDBBTN = new System.Windows.Forms.Button();
+            this.SuspendLayout();
+            // 
+            // TestDBBTN
+            // 
+            this.TestDBBTN.Location = new System.Drawing.Point(53, 46);
+            this.TestDBBTN.Name = "TestDBBTN";
+            this.TestDBBTN.Size = new System.Drawing.Size(133, 43);
+            this.TestDBBTN.TabIndex = 0;
+            this.TestDBBTN.Text = "Test Exhibition Sales";
+            this.TestDBBTN.UseVisualStyleBackColor = true;
+            this.TestDBBTN.Click += new System.EventHandler(this.TestDBBTN_Click);
+            // 
+            // SearchForm
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.TestDBBTN);
+            this.Name = "SearchForm";
             this.Text = "SearchForm";
+            this.ResumeLayout(false);
+
         }
 
         #endregion
+
+        private System.Windows.Forms.Button TestDBBTN;
     }
 }
